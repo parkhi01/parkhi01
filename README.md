@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm a Full-Stack Software Engineer 👋
 
-<!--
-**parkhi01/parkhi01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build complete software products end to end — from idea to deployment — for clients worldwide.
 
-Here are some ideas to get you started:
+## What I build
+- 🌐 Web apps & websites
+- 📱 Mobile apps
+- 🧩 CRM & SaaS platforms
+- ⚙️ Deep backend systems & APIs
+- 🤖 Business automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I work
+- One engineer, full ownership: frontend, backend, database and deployment
+- Clean architecture that is easy to maintain and scale
+- Clear communication and reliable delivery
+
+## Currently
+- 🚀 Building web, mobile and backend products for clients worldwide
+- 💬 Open to discussing new projects and collaborations
+
+Thanks for visiting my profile!
